@@ -1,28 +1,10 @@
 📚 Interactive Quiz App (HTML, CSS, JavaScript)
 An interactive, user-friendly quiz application built with HTML, CSS, and Vanilla JavaScript. This project allows users to answer multiple-choice questions, view their score, and get feedback on correct and incorrect answers.
 
-✨ Features
-✅ Dynamic multiple-choice questions (5 by default)
 
-⏱ Countdown timer (60 seconds)
 
-📊 Live progress tracking (answered/total)
+<img width="1536" height="1024" alt="Quiz App Images" src="https://github.com/user-attachments/assets/cee2f3b0-9d99-4a78-aae1-86164904aba6" />
 
-🟢 Show correct answers after submission
-
-🔄 Restart quiz option
-
-🎨 Clean, responsive, and modern UI
-
-🛠️ Technologies Used
-HTML5
-
-CSS3 (with transitions, animations, and responsive layout)
-
-JavaScript (DOM manipulation, timers, logic handling)
-
-🚀 Getting Started
-Clone the repository:
 
 bash
 Copy
